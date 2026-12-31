@@ -1,0 +1,23 @@
+{
+ "ansible-win_replace": 5,
+ "catch-the-plane": 0,
+ "claude-mods": 14,
+ "clip-agent": 8,
+ "coffee-hook": 0,
+ "community.windows": 0,
+ "devops-cheatsheets": 0,
+ "devops-idp": 3,
+ "drop-table": 0,
+ "git-tree": 0,
+ "grafana-alerts": 0,
+ "grafana-azure-bridge": 0,
+ "mishgoldenberg": 0,
+ "opus-eye": 0,
+ "our-sky": 0,
+ "reelkit": 0,
+ "self-hosted-ai-assistant": 0,
+ "telegram-agent-aws": 0,
+ "telegram-bot-starter": 0,
+ "telegram-tilt-game": 0,
+ "zeno-dart": 0
+}
